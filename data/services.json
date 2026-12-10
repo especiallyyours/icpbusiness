@@ -1,0 +1,762 @@
+[
+ {
+  "id": "01",
+  "category": "storefront",
+  "icon": "inventory_2",
+  "bullets": [
+   "Listing creation & SEO optimization",
+   "Variant setup, bulk upload & cleanup",
+   "Inventory & complete store management"
+  ],
+  "tools": "Shopify · BigCommerce · Woo",
+  "eyebrow": "01 · ECOMMERCE & CATALOG MANAGEMENT",
+  "title": "Ecommerce & catalog management",
+  "summary": "Maintain accurate, searchable product catalogs and reliable store operations.",
+  "scope": [
+   {
+    "group": "Set up products",
+    "icon": "list-plus",
+    "items": [
+     [
+      "upload",
+      "Basic product upload",
+      "Upload approved product data and images."
+     ],
+     [
+      "file-text",
+      "Listing creation",
+      "Structured titles, descriptions, tags and attributes."
+     ],
+     [
+      "pen-line",
+      "Product description writing",
+      "Product copy written from approved specifications."
+     ],
+     [
+      "layers",
+      "Variant setup",
+      "Sizes, colors and variant relationships."
+     ],
+     [
+      "file-spreadsheet",
+      "Bulk upload",
+      "Import fields mapped and batch uploads validated."
+     ]
+    ]
+   },
+   {
+    "group": "Organize and improve",
+    "icon": "sparkles",
+    "items": [
+     [
+      "search",
+      "Product page SEO",
+      "Keywords and metadata on product and listing pages."
+     ],
+     [
+      "eraser",
+      "Catalog cleanup",
+      "Duplicates, missing fields and inconsistent data fixed."
+     ],
+     [
+      "folder-tree",
+      "Collection and category setup",
+      "Collections, categories and navigation rules."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Shopify, BigCommerce, WooCommerce; CSV and spreadsheet workflows.",
+  "deliverables": "Validated listings, import files, QA checklist and exception report.",
+  "requirements": "Client-approved brief, appropriate access and assets, agreed work volume, quality checks and acceptance criteria."
+ },
+ {
+  "id": "02",
+  "category": "storefront",
+  "icon": "code",
+  "bullets": [
+   "Basic & advanced Shopify stores",
+   "Theme customization & redesigns",
+   "Migrations, speed & maintenance"
+  ],
+  "tools": "Shopify · WordPress · BigCommerce",
+  "eyebrow": "02 · WEBSITE & ECOMMERCE DEVELOPMENT",
+  "title": "Website & ecommerce development",
+  "summary": "Build, improve and maintain ecommerce storefronts.",
+  "scope": [
+   {
+    "group": "Build a new store or site",
+    "icon": "hammer",
+    "items": [
+     [
+      "store",
+      "Basic Shopify store",
+      "Theme-based storefront with essential pages."
+     ],
+     [
+      "sparkles",
+      "Advanced Shopify",
+      "Custom sections and advanced storefront features."
+     ],
+     [
+      "shopping-bag",
+      "BigCommerce store",
+      "Storefront, catalog and checkout settings."
+     ],
+     [
+      "globe",
+      "WordPress website",
+      "Responsive business or content websites."
+     ],
+     [
+      "shopping-cart",
+      "WooCommerce",
+      "WordPress ecommerce features."
+     ],
+     [
+      "layout-template",
+      "Landing page",
+      "Campaign-specific responsive pages."
+     ]
+    ]
+   },
+   {
+    "group": "Improve what you have",
+    "icon": "trending-up",
+    "items": [
+     [
+      "palette",
+      "Theme customization",
+      "Layout, styling and functionality changes."
+     ],
+     [
+      "layout-dashboard",
+      "Website redesign",
+      "Fresh layout, navigation and visual experience."
+     ],
+     [
+      "arrow-right-left",
+      "Platform migration",
+      "Agreed data, content and redirects moved over."
+     ],
+     [
+      "plug",
+      "App setup",
+      "Store apps installed, configured and tested."
+     ],
+     [
+      "gauge",
+      "Speed optimization",
+      "Performance review and agreed fixes."
+     ]
+    ]
+   },
+   {
+    "group": "Keep it running",
+    "icon": "shield-check",
+    "items": [
+     [
+      "bug",
+      "Bug fixing",
+      "Scoped technical issues diagnosed and resolved."
+     ],
+     [
+      "wrench",
+      "Maintenance",
+      "Routine updates, testing and minor fixes."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Shopify, BigCommerce, WordPress, WooCommerce.",
+  "deliverables": "Tested storefront or code, release notes, handover and rollback plan.",
+  "requirements": "Client-approved brief, appropriate access and assets, agreed work volume, quality checks and acceptance criteria."
+ },
+ {
+  "category": "growth",
+  "icon": "campaign",
+  "title": "Digital marketing",
+  "summary": "Plan, create and run campaigns across paid ads, social, creative, search and email.",
+  "bullets": [],
+  "tools": "",
+  "scope": [
+   {
+    "group": "Paid ads and social",
+    "icon": "target",
+    "items": [
+     [
+      "target",
+      "Google Ads setup and management",
+      "Account structure, search campaigns, remarketing and ongoing optimization."
+     ],
+     [
+      "shopping-basket",
+      "Google Shopping and Merchant Center",
+      "Product feeds, shopping campaigns and feed issue fixes."
+     ],
+     [
+      "zap",
+      "Performance Max",
+      "Performance Max assets and performance."
+     ],
+     [
+      "users",
+      "Meta Ads setup and management",
+      "Campaigns, audiences, remarketing, creative tests and budgets."
+     ],
+     [
+      "calendar-days",
+      "Social media management",
+      "Agreed social content planned and published across channels."
+     ]
+    ]
+   },
+   {
+    "group": "Creative and design",
+    "icon": "palette",
+    "items": [
+     [
+      "image",
+      "Product image editing",
+      "Retouching, cropping and background removal."
+     ],
+     [
+      "panels-top-left",
+      "Website banners and homepage heroes",
+      "Promotional web graphics in agreed sizes."
+     ],
+     [
+      "layout-grid",
+      "Social and display ad creative",
+      "Static posts and coordinated ad sets."
+     ],
+     [
+      "pen-tool",
+      "Logo and brand identity",
+      "Logo concepts, colors, typography and guidelines."
+     ],
+     [
+      "info",
+      "Marketplace infographics",
+      "Product feature and benefit graphics."
+     ]
+    ]
+   },
+   {
+    "group": "Video and AI creative",
+    "icon": "clapperboard",
+    "items": [
+     [
+      "wand-sparkles",
+      "AI promotional and lifestyle images",
+      "Visuals created from approved briefs and reference assets."
+     ],
+     [
+      "smartphone",
+      "Instagram Reels and YouTube Shorts",
+      "Vertical edits with captions and transitions."
+     ],
+     [
+      "film",
+      "Product promo videos and AI commercials",
+      "Product-focused and AI-assisted video."
+     ],
+     [
+      "sparkle",
+      "Motion graphics and animated banners",
+      "Animated typography and web campaign assets."
+     ]
+    ]
+   },
+   {
+    "group": "SEO and local SEO",
+    "icon": "search",
+    "items": [
+     [
+      "scan-search",
+      "SEO audit and keyword research",
+      "Visibility, content and technical review; search terms and intent."
+     ],
+     [
+      "code",
+      "On-page, technical and ecommerce SEO",
+      "Metadata, crawlability, and category and product page structure."
+     ],
+     [
+      "map-pin",
+      "Google Business Profile",
+      "Setup and ongoing management for every location."
+     ],
+     [
+      "map",
+      "Local SEO and content writing",
+      "Local pages, consistent business information and search-informed content."
+     ]
+    ]
+   },
+   {
+    "group": "Email and SMS marketing",
+    "icon": "mail",
+    "items": [
+     [
+      "mail",
+      "Email design and HTML templates",
+      "Campaign layouts and responsive templates."
+     ],
+     [
+      "workflow",
+      "Automations",
+      "Welcome, abandoned-cart and lifecycle flows."
+     ],
+     [
+      "users-round",
+      "Segmentation and campaigns",
+      "Audience segments and recurring campaign management."
+     ],
+     [
+      "message-square",
+      "SMS campaigns",
+      "Consent-based SMS messages and calendars."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Google Ads, Merchant Center, Meta Ads Manager, Search Console, Google Business Profile, Brevo, Klaviyo, Mailchimp, Shopify Email, Judge.me; design, video and approved AI tools.",
+  "deliverables": "Campaign structure and optimization logs, creative assets and exports, SEO audits and recommendations, tested email and SMS automations, and performance reports. Media spend is separate; rankings are not guaranteed.",
+  "id": "03"
+ },
+ {
+  "category": "systems",
+  "icon": "erp",
+  "title": "ERP implementation",
+  "summary": "Set up the systems that run your business: ERP, warehouse, projects and product data.",
+  "bullets": [],
+  "tools": "",
+  "scope": [
+   {
+    "group": "Plan",
+    "icon": "map",
+    "items": [
+     [
+      "route",
+      "Process mapping",
+      "Current workflows mapped and the target setup agreed before configuration."
+     ]
+    ]
+   },
+   {
+    "group": "Implement",
+    "icon": "boxes",
+    "items": [
+     [
+      "boxes",
+      "Zoho implementation",
+      "Zoho apps such as Books, Inventory and CRM set up around your workflows."
+     ],
+     [
+      "server",
+      "ERPNext implementation",
+      "ERPNext modules, data and user roles."
+     ],
+     [
+      "warehouse",
+      "WMS setup",
+      "Warehouse locations, stock movements, picking and packing."
+     ],
+     [
+      "folder-kanban",
+      "Project tracking setup",
+      "Zoho Projects or similar for tasks, timelines and reporting."
+     ],
+     [
+      "package",
+      "Product master data",
+      "Product data kept consistent across your ERP, store and channels."
+     ]
+    ]
+   },
+   {
+    "group": "Go live",
+    "icon": "rocket",
+    "items": [
+     [
+      "database",
+      "Data migration",
+      "Agreed products, customers, vendors and records moved into the new system."
+     ],
+     [
+      "graduation-cap",
+      "Training and handover",
+      "Your team trained and the setup documented."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Zoho, ERPNext, warehouse management (WMS) and project tracking tools.",
+  "deliverables": "Configured system, migrated data, user guides and training, and a handover document.",
+  "id": "04"
+ },
+ {
+  "category": "systems",
+  "icon": "integrations",
+  "title": "Integrations & AI automations",
+  "summary": "Connect your apps and automate repetitive work, with AI where it helps.",
+  "bullets": [],
+  "tools": "",
+  "scope": [
+   {
+    "group": "Connect",
+    "icon": "plug",
+    "items": [
+     [
+      "plug",
+      "App and API integrations",
+      "Your store, marketplaces, ERP, CRM and marketing tools connected."
+     ],
+     [
+      "refresh-cw",
+      "Order and inventory sync",
+      "Orders, stock and product data kept in sync across channels."
+     ],
+     [
+      "network",
+      "Data pipelines",
+      "Data moved between systems to feed dashboards and reports."
+     ]
+    ]
+   },
+   {
+    "group": "Automate with AI",
+    "icon": "sparkles",
+    "items": [
+     [
+      "workflow",
+      "Workflow automation",
+      "Routine tasks automated with no-code and custom workflows."
+     ],
+     [
+      "scan-text",
+      "AI document reading",
+      "Order forms, invoices and PDFs read into structured data, checked by people."
+     ],
+     [
+      "bot",
+      "AI assistants and chatbots",
+      "Chatbots for customers and your team, trained on your content."
+     ],
+     [
+      "pen-line",
+      "AI content workflows",
+      "Product descriptions, tagging and summaries with AI, reviewed by people."
+     ]
+    ]
+   },
+   {
+    "group": "Keep it running",
+    "icon": "shield-check",
+    "items": [
+     [
+      "activity",
+      "Monitoring and maintenance",
+      "Automations watched, failures fixed and everything kept up to date."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Shopify, marketplaces, Zoho, ERPNext, CRMs, automation platforms and approved AI tools.",
+  "deliverables": "Working integrations and automations, a flow map, test results and run notes.",
+  "id": "05"
+ },
+ {
+  "id": "06",
+  "category": "growth",
+  "icon": "analytics",
+  "bullets": [
+   "GA4, GTM & conversion tracking",
+   "Looker Studio & Power BI dashboards",
+   "Sales & funnel drop-off analysis"
+  ],
+  "tools": "GA4 · GTM · Looker · Power BI",
+  "eyebrow": "08 · DATA ANALYTICS & REPORTING",
+  "title": "Data analytics & reporting",
+  "summary": "Turn ecommerce and marketing data into actionable reporting.",
+  "scope": [
+   {
+    "group": "Tracking",
+    "icon": "crosshair",
+    "items": [
+     [
+      "bar-chart-3",
+      "GA4 setup",
+      "Analytics properties and agreed events."
+     ],
+     [
+      "tag",
+      "GTM setup",
+      "Approved tags and triggers implemented and tested."
+     ],
+     [
+      "mouse-pointer-click",
+      "Conversion tracking",
+      "Conversion events and attribution settings validated."
+     ]
+    ]
+   },
+   {
+    "group": "Dashboards",
+    "icon": "layout-dashboard",
+    "items": [
+     [
+      "pie-chart",
+      "Looker Studio dashboard",
+      "Dashboards built from approved data sources."
+     ],
+     [
+      "store",
+      "Shopify dashboard",
+      "Store sales, orders and product KPIs."
+     ],
+     [
+      "bar-chart-big",
+      "Power BI dashboard",
+      "Interactive reports and data models."
+     ]
+    ]
+   },
+   {
+    "group": "Analysis and reporting",
+    "icon": "line-chart",
+    "items": [
+     [
+      "trending-up",
+      "Sales analysis",
+      "Sales trends and product and channel performance."
+     ],
+     [
+      "filter",
+      "Funnel analysis",
+      "Funnel drop-offs and device and channel differences."
+     ],
+     [
+      "file-bar-chart",
+      "Reporting",
+      "Recurring KPI reports with commentary."
+     ]
+    ]
+   }
+  ],
+  "platforms": "GA4, Google Tag Manager, Looker Studio, Shopify Analytics, Power BI.",
+  "deliverables": "Dashboard, KPI definitions, validation notes and actionable observations.",
+  "requirements": "Client-approved brief, appropriate access and assets, agreed work volume, quality checks and acceptance criteria."
+ },
+ {
+  "id": "07",
+  "category": "storefront",
+  "icon": "storefront",
+  "bullets": [
+   "Amazon, Walmart, eBay & Etsy listings",
+   "Amazon A+ content & optimization",
+   "Inventory support & Amazon PPC"
+  ],
+  "tools": "Amazon · Walmart · eBay · Etsy",
+  "eyebrow": "09 · MARKETPLACE MANAGEMENT",
+  "title": "Marketplace management",
+  "summary": "Support accurate listings and ongoing marketplace operations.",
+  "scope": [
+   {
+    "group": "Listings",
+    "icon": "list",
+    "items": [
+     [
+      "shopping-cart",
+      "Amazon listing",
+      "Amazon listings from approved product data."
+     ],
+     [
+      "store",
+      "Walmart listing",
+      "Walmart listings and required attributes."
+     ],
+     [
+      "tag",
+      "eBay listing",
+      "eBay listings and item specifics."
+     ],
+     [
+      "heart",
+      "Etsy listing",
+      "Etsy listings for eligible products."
+     ]
+    ]
+   },
+   {
+    "group": "Grow sales",
+    "icon": "trending-up",
+    "items": [
+     [
+      "layout-template",
+      "Amazon A+ content",
+      "Enhanced content modules for eligible brands."
+     ],
+     [
+      "search",
+      "Listing optimization",
+      "Titles, attributes, images and search content improved."
+     ],
+     [
+      "target",
+      "Amazon PPC",
+      "Approved Amazon advertising campaigns managed."
+     ]
+    ]
+   },
+   {
+    "group": "Account",
+    "icon": "user-cog",
+    "items": [
+     [
+      "user-cog",
+      "Account setup",
+      "Account configuration and onboarding."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Amazon, Walmart (US), eBay, Etsy; subject to seller eligibility.",
+  "deliverables": "Validated listings, content assets, issue log and performance reports; platform approval not guaranteed.",
+  "requirements": "Client-approved brief, appropriate access and assets, agreed work volume, quality checks and acceptance criteria."
+ },
+ {
+  "id": "08",
+  "category": "sourcing",
+  "icon": "factory",
+  "bullets": [
+   "Product & market trend research",
+   "Supplier shortlists & quote comparison",
+   "Vendor coordination & sample tracking"
+  ],
+  "tools": "Directories · Comparison Matrix",
+  "eyebrow": "10 · PRODUCT SOURCING & SUPPLIER RESEARCH",
+  "title": "Product sourcing & supplier research",
+  "summary": "Identify product opportunities and support supplier evaluation.",
+  "scope": [
+   {
+    "group": "Research",
+    "icon": "search",
+    "items": [
+     [
+      "lightbulb",
+      "Product research",
+      "Products researched against agreed criteria."
+     ],
+     [
+      "swords",
+      "Competitor research",
+      "Competitor ranges and product attributes compared."
+     ],
+     [
+      "trending-up",
+      "Market trend research",
+      "Category trends and market signals."
+     ]
+    ]
+   },
+   {
+    "group": "Suppliers",
+    "icon": "handshake",
+    "items": [
+     [
+      "factory",
+      "Supplier research",
+      "Potential suppliers identified and findings documented."
+     ],
+     [
+      "scale",
+      "Supplier comparison",
+      "Quotations collected and supplier terms compared."
+     ],
+     [
+      "handshake",
+      "Vendor management",
+      "Vendors onboarded, samples followed up, terms and performance tracked."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Supplier directories, research tools and spreadsheets.",
+  "deliverables": "Research shortlist, comparison matrix and due diligence notes; supplier performance not guaranteed.",
+  "requirements": "Client-approved brief, appropriate access and assets, agreed work volume, quality checks and acceptance criteria."
+ },
+ {
+  "id": "09",
+  "category": "storefront",
+  "icon": "local_shipping",
+  "bullets": [
+   "Store setup & supplier app integration",
+   "Product import & stock monitoring",
+   "Order processing & tracking follow-ups"
+  ],
+  "tools": "Storefronts & Supplier Apps",
+  "eyebrow": "11 · DROPSHIPPING OPERATIONS",
+  "title": "Operations",
+  "summary": "Run the day-to-day behind your store: orders, inventory, fulfillment partners and returns.",
+  "scope": [
+   {
+    "group": "Orders",
+    "icon": "clipboard-list",
+    "items": [
+     [
+      "clipboard-list",
+      "Order processing",
+      "Orders processed daily and exceptions resolved."
+     ],
+     [
+      "mailbox",
+      "Mail order processing",
+      "Catalog and mail orders turned into store orders, with payments checked."
+     ],
+     [
+      "undo-2",
+      "Returns and refunds",
+      "Returns, exchanges and refund approvals handled."
+     ]
+    ]
+   },
+   {
+    "group": "Inventory and fulfillment",
+    "icon": "warehouse",
+    "items": [
+     [
+      "boxes",
+      "Inventory monitoring",
+      "Stock checked across channels and discrepancies flagged."
+     ],
+     [
+      "truck",
+      "3PL and warehouse coordination",
+      "Receiving, stock and shipments coordinated with your 3PL, such as ShipBob."
+     ],
+     [
+      "phone-call",
+      "Supplier coordination",
+      "Follow-ups with suppliers on stock, shipments and tracking."
+     ]
+    ]
+   },
+   {
+    "group": "Dropshipping",
+    "icon": "package-open",
+    "items": [
+     [
+      "settings-2",
+      "Dropship store setup",
+      "Dropship apps and supplier workflows set up and tested."
+     ]
+    ]
+   }
+  ],
+  "platforms": "Shopify and other ecommerce platforms, 3PL portals such as ShipBob, CRMs such as Crisp, Google Sheets and supplier apps.",
+  "deliverables": "Order exception log, tracking updates, stock and returns reports. We coordinate your warehouse or 3PL; we do not run a warehouse ourselves.",
+  "requirements": "Client-approved brief, appropriate access and assets, agreed work volume, quality checks and acceptance criteria."
+ }
+]

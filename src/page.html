@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICP Business</title>
+<meta name="description" content="Development, creative, marketing, SEO, analytics and operations for ecommerce brands, run by one integrated team at ICP Business. Serving retailers, D2C brands and agencies in the US, UK and Australia.">
+<meta name="theme-color" content="#0b1120">
+{{HEAD_EXTRA}}
+<link rel="preload" href="fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="hero.css">
+</head>
+<body class="bg-white font-sans text-slate-900 antialiased">
+<a href="#services" class="sr-only z-[60] rounded-md bg-white px-4 py-2 text-sm font-semibold text-slate-900 focus:not-sr-only focus:fixed focus:left-4 focus:top-4">Skip to services</a>
+
+<!-- ============ Header: centered links, sliding underline, Services mega menu ============ -->
+<header class="sticky top-0 z-40 bg-hero">
+  <div class="mx-auto flex h-16 max-w-[1600px] items-center justify-between px-4 sm:px-6 lg:grid lg:grid-cols-[1fr_auto_1fr] lg:px-10">
+    <a href="#top" class="flex items-center gap-2.5">{{LOGO}}<span class="leading-none"><span class="block text-[17px] font-semibold text-white">ICP Business</span></span></a>
+    <nav class="relative hidden h-16 items-center gap-8 lg:flex" id="nav" aria-label="Primary">
+      <a class="navlink" href="#top">Home</a>
+      <button class="navlink" id="megaBtn" aria-expanded="false" aria-controls="mega">Services<i data-lucide="chevron-down" class="h-3.5 w-3.5 transition-transform" id="megaChev"></i></button>
+      <a class="navlink" href="#projects">Projects</a>
+      <a class="navlink" href="#testimonials">Testimonials</a>
+      <a class="navlink" href="#about">About Us</a>
+      <span class="ubar" id="ubar"></span>
+    </nav>
+    <div class="flex items-center justify-end gap-2">
+      <a href="tel:+914029329474" class="hidden h-9 items-center gap-2 rounded-md px-3 text-sm font-medium text-slate-300 hover:bg-white/5 hover:text-white xl:inline-flex"><i data-lucide="phone" class="h-4 w-4"></i>+91 40 2932 9474</a>
+      <a href="#contact" class="hidden h-9 items-center gap-1.5 rounded-md bg-white px-4 text-sm font-medium text-slate-900 shadow-sm hover:bg-slate-100 sm:inline-flex">Contact Us<i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      <button id="mOpen" class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-white/10 text-white lg:hidden" aria-label="Open menu" aria-expanded="false" aria-controls="mMenu"><i data-lucide="menu" class="h-5 w-5"></i></button>
+    </div>
+  </div>
+  <!-- mega menu -->
+  <div id="mega" class="mega absolute inset-x-0 top-full hidden lg:block">
+    <div class="mx-auto max-w-[1180px] px-10 pt-2">
+      <div id="megaCard" class="mega-card grid grid-cols-[1fr_300px] overflow-hidden rounded-xl border border-white/10 bg-[#0e1628] shadow-2xl">
+        <div class="grid grid-cols-3 gap-1 p-3">{{MEGA}}
+        </div>
+        <div class="flex flex-col justify-between border-l border-white/10 bg-gradient-to-b from-blue-600/20 to-transparent p-6">
+          <div><span class="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-400/10 px-2.5 py-0.5 text-xs font-semibold text-sky-300"><i data-lucide="sparkles" class="h-3 w-3"></i>Free consultation</span>
+          <p class="mt-4 text-lg font-semibold text-white">Not sure where to start?</p>
+          <p class="mt-2 text-sm leading-relaxed text-slate-400">Tell us about your store. We'll suggest the services and the way of working that fit.</p></div>
+          <a {{BOOK}} class="mt-6 inline-flex h-9 items-center justify-center gap-1.5 rounded-md bg-brand px-4 text-sm font-medium text-white hover:bg-blue-700">Book a free 15-minute call<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- mobile menu (phones and tablets) -->
+<div id="mMenu" class="mmenu fixed inset-x-0 bottom-0 top-16 z-40 flex flex-col overflow-y-auto bg-hero px-4 pb-6 sm:px-6 lg:hidden" hidden>
+  <nav class="flex flex-col divide-y divide-white/10 border-b border-white/10" aria-label="Mobile">
+    <a href="#top" class="flex h-14 items-center justify-between text-lg font-medium text-white">Home<i data-lucide="chevron-right" class="h-5 w-5 text-slate-500"></i></a>
+    <div>
+      <button id="mSvcBtn" class="flex h-14 w-full items-center justify-between text-lg font-medium text-white" aria-expanded="false" aria-controls="mSvc">Services<i data-lucide="chevron-down" class="h-5 w-5 text-slate-500 transition-transform" id="mSvcChev"></i></button>
+      <div id="mSvc" class="hidden pb-3 pl-1">{{MOBILE_SERVICES}}</div>
+    </div>
+    <a href="#projects" class="flex h-14 items-center justify-between text-lg font-medium text-white">Projects<i data-lucide="chevron-right" class="h-5 w-5 text-slate-500"></i></a>
+    <a href="#testimonials" class="flex h-14 items-center justify-between text-lg font-medium text-white">Testimonials<i data-lucide="chevron-right" class="h-5 w-5 text-slate-500"></i></a>
+    <a href="#about" class="flex h-14 items-center justify-between text-lg font-medium text-white">About Us<i data-lucide="chevron-right" class="h-5 w-5 text-slate-500"></i></a>
+  </nav>
+  <div class="mt-auto grid gap-3 pt-8">
+    <a href="#contact" class="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-white text-base font-medium text-slate-900">Contact Us<i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+    <div class="grid grid-cols-2 gap-3">
+      <a href="tel:+914029329474" class="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-white/15 text-sm font-medium text-white"><i data-lucide="phone" class="h-4 w-4"></i>Call</a>
+      <a href="mailto:info@icpsolutions.in" class="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-white/15 text-sm font-medium text-white"><i data-lucide="mail" class="h-4 w-4"></i>Email</a>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+  <!-- ============ Hero ============ -->
+  <section class="relative overflow-hidden bg-hero text-white">
+    <div class="pointer-events-none absolute inset-0 opacity-[.07]" style="background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse at 30% 40%,#000 20%,transparent 70%)"></div>
+    <div class="relative mx-auto grid max-w-[1600px] grid-cols-1 items-center gap-10 px-4 pb-12 pt-10 sm:px-6 lg:grid-cols-2 lg:px-10 lg:pb-16 lg:pt-14">
+      <div>
+        <h1 class="text-[42px] font-bold leading-[1.04] tracking-[-0.04em] sm:text-6xl lg:text-[64px]">We run. <span class="bg-gradient-to-r from-sky-400 via-indigo-400 to-sky-300 bg-clip-text text-transparent">You grow.</span></h1>
+        <p class="mt-4 max-w-xl text-base leading-relaxed text-slate-400 lg:mt-5 lg:text-lg">Scale your business, not your overheads. Development, creative, marketing, SEO, analytics and operations, run by one integrated team.</p>
+        <ul class="mt-6 grid max-w-xl grid-cols-1 gap-x-6 gap-y-3 text-[15px] text-slate-200 sm:grid-cols-2 lg:mt-7">
+          <li class="flex items-center gap-2.5"><i data-lucide="users" class="h-4 w-4 text-sky-400"></i>One team, multiple experts</li>
+          <li class="flex items-center gap-2.5"><i data-lucide="sparkles" class="h-4 w-4 text-sky-400"></i>AI-powered, human-led</li>
+          <li class="flex items-center gap-2.5"><i data-lucide="sliders-horizontal" class="h-4 w-4 text-sky-400"></i>Flexible and scalable</li>
+          <li class="flex items-center gap-2.5"><i data-lucide="shield-check" class="h-4 w-4 text-sky-400"></i>End-to-end management</li>
+        </ul>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row lg:mt-9">
+          <a href="#contact" class="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-brand px-6 sm:h-11 text-sm font-medium text-white shadow-lg shadow-blue-600/25 hover:bg-blue-700">Let's grow together<i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+          <a href="#services" class="inline-flex h-12 items-center justify-center gap-2 rounded-md border border-white/15 px-6 sm:h-11 text-sm font-medium text-white hover:bg-white/5"><i data-lucide="layout-grid" class="h-4 w-4"></i>Explore services</a>
+        </div>
+        <div class="mt-10 border-t border-white/10 pt-6">
+          <p class="text-xs font-medium text-slate-500">Platforms we work on</p>
+          <div class="track -mx-4 mt-3 flex gap-x-6 overflow-x-auto whitespace-nowrap px-4 text-sm font-semibold text-slate-400 sm:mx-0 sm:px-0 lg:flex-wrap lg:gap-y-2">
+            <span>Shopify</span><span>WooCommerce</span><span>BigCommerce</span><span>Amazon</span><span>Meta Ads</span><span>Google Ads</span><span>Klaviyo</span>
+          </div>
+        </div>
+      </div>
+      <div class="hidden justify-center lg:flex">{{VISUAL}}</div>
+      <!-- mobile: the six areas around one team, as a compact card -->
+      <div class="rounded-2xl border border-white/10 bg-gradient-to-b from-blue-600/15 to-transparent p-4 lg:hidden">
+        <div class="mb-3 flex items-center justify-center gap-2 text-xs font-bold tracking-[.18em] text-sky-300"><i data-lucide="layers" class="h-4 w-4"></i>ONE TEAM · ONE PARTNER</div>
+        <div class="grid grid-cols-3 gap-2">{{MOBILE_VISUAL}}</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Services: tabs + bento + sheet ============ -->
+  <section id="services" class="bg-slate-50 py-12 lg:py-16">
+    <div class="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+      <div class="flex items-end justify-between gap-8">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl font-bold tracking-tight text-slate-900 lg:text-4xl">Flagship ecommerce pillars and specialized support.</h2>
+          <p class="mt-3 text-base text-slate-600 lg:text-lg">Open any service to see its full scope.</p>
+        </div>
+
+      </div>
+      <div class="mt-8 grid grid-cols-2 gap-3 lg:mt-10 lg:grid-cols-12 lg:gap-4" id="bento">{{TILES}}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Projects: case studies ============ -->
+  <section id="projects" class="py-12 lg:py-16">
+    <div class="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+      <div class="flex flex-wrap items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <h2 class="text-3xl font-bold tracking-tight text-slate-900 lg:text-4xl">Stores we build and run.</h2>
+          <p class="mt-3 text-base text-slate-600 lg:text-lg">Real clients, real numbers. Here is what running the work for them looks like.</p>
+        </div>
+        <a {{BOOK}} class="inline-flex h-11 items-center gap-2 rounded-md border border-slate-300 bg-white px-5 text-sm font-medium text-slate-900 hover:bg-slate-100"><i data-lucide="calendar-clock" class="h-4 w-4"></i>Book a free 15-minute call</a>
+      </div>
+
+      <!-- featured: Especially Yours -->
+      <article id="project-ey" class="scroll-mt-24 mt-8 overflow-hidden rounded-2xl border border-slate-200 bg-white lg:mt-10">
+        <div class="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)]">
+          <div class="flex flex-col p-6 lg:p-10">
+            <img src="projects/logo-ey.png" alt="Especially Yours" width="1200" height="142" class="h-7 w-auto self-start lg:h-8" loading="lazy">
+            <h3 class="mt-6 text-2xl font-bold tracking-tight text-slate-900 lg:text-[28px] lg:leading-tight">Built from scratch, from dropshipping to 30,000 SKUs.</h3>
+            <p class="mt-3 text-slate-600">We launched Especially Yours on Shopify as a dropshipping store, moved it to its own inventory, and now run its operations end to end.</p>
+            <ol class="mt-6 grid gap-3 sm:grid-cols-3">
+              <li class="rounded-xl bg-slate-50 p-4"><div class="flex items-center gap-2 text-sm font-semibold text-slate-900"><span class="flex h-6 w-6 items-center justify-center rounded-full bg-brand text-xs text-white">1</span>Launch</div><p class="mt-2 text-sm text-slate-600">Shopify store built from scratch and run as dropshipping.</p></li>
+              <li class="rounded-xl bg-slate-50 p-4"><div class="flex items-center gap-2 text-sm font-semibold text-slate-900"><span class="flex h-6 w-6 items-center justify-center rounded-full bg-brand text-xs text-white">2</span>Grow</div><p class="mt-2 text-sm text-slate-600">Own inventory, warehousing and fulfillment through ShipBob.</p></li>
+              <li class="rounded-xl bg-slate-50 p-4"><div class="flex items-center gap-2 text-sm font-semibold text-slate-900"><span class="flex h-6 w-6 items-center justify-center rounded-full bg-brand text-xs text-white">3</span>Scale</div><p class="mt-2 text-sm text-slate-600">Crisp CRM, Google Sheets automations and a custom AI tool.</p></li>
+            </ol>
+            <dl class="mt-8 grid grid-cols-3 gap-4 border-t border-slate-200 pt-6">
+              <div><dt class="sr-only">Best month</dt><dd class="text-2xl font-bold text-slate-900 lg:text-3xl">$1.5M</dd><dd class="mt-1 text-sm text-slate-500">sales in its best month</dd></div>
+              <div><dt class="sr-only">Orders</dt><dd class="text-2xl font-bold text-slate-900 lg:text-3xl">1K–1.5K</dd><dd class="mt-1 text-sm text-slate-500">orders every month</dd></div>
+              <div><dt class="sr-only">Catalog</dt><dd class="text-2xl font-bold text-slate-900 lg:text-3xl">30,000</dd><dd class="mt-1 text-sm text-slate-500">SKUs across 6,000 products</dd></div>
+            </dl>
+          </div>
+          <div class="relative bg-gradient-to-br from-rose-50 via-slate-50 to-amber-50 p-6 lg:p-10">
+            <figure class="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-xl shadow-slate-900/10">
+              <div class="flex items-center gap-1.5 border-b border-slate-200 bg-slate-50 px-3 py-2"><span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span><span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span><span class="h-2.5 w-2.5 rounded-full bg-slate-300"></span><span class="ml-3 truncate rounded bg-white px-2 py-0.5 text-xs text-slate-500">especiallyyours1.com</span></div>
+              <img src="projects/ey-home.webp" alt="Especially Yours home page" width="1400" height="658" loading="lazy" class="block w-full">
+            </figure>
+            <div class="mt-5 flex flex-wrap gap-2 text-xs font-medium text-slate-700">
+              <span class="rounded-full border border-slate-200 bg-white px-3 py-1">Website &amp; ecommerce development</span><span class="rounded-full border border-slate-200 bg-white px-3 py-1">Operations</span><span class="rounded-full border border-slate-200 bg-white px-3 py-1">Digital marketing</span><span class="rounded-full border border-slate-200 bg-white px-3 py-1">Integrations &amp; AI automations</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Label Shopper + Peter Harris: one site, two brands -->
+      <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4 lg:p-6">
+        <p class="flex items-center gap-2 px-1 text-sm text-slate-600"><i data-lucide="git-merge" class="h-4 w-4 text-brand"></i>Two brands, one Shopify website, each with its own domain, logo and store switcher.</p>
+        <div class="mt-4 grid gap-4 lg:grid-cols-2 lg:gap-6">
+          <article id="project-ls" class="flex scroll-mt-24 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white">
+            <img src="projects/ls-home.webp" alt="Label Shopper home page" width="1400" height="651" loading="lazy" class="block aspect-[16/7] w-full border-b border-slate-200 object-cover object-top">
+            <div class="flex flex-1 flex-col p-6 lg:p-8">
+              <div class="flex h-11 items-center"><img src="projects/logo-ls.png" alt="Label Shopper" width="600" height="122" class="h-8 w-auto" loading="lazy"></div>
+              <h3 class="mt-5 text-xl font-bold tracking-tight text-slate-900 lg:text-2xl">Local marketing that brings shoppers into 76 stores.</h3>
+              <ul class="mt-4 space-y-2.5 text-[15px] text-slate-600">
+                <li class="flex gap-2.5"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>Google Business Profiles kept current for every location</li>
+                <li class="flex gap-2.5"><i data-lucide="locate" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>Store Locator and local listing ads, piloting in the top 5 stores</li>
+                <li class="flex gap-2.5"><i data-lucide="gift" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>Holiday Treasure Hunt contest: page, daily clues and campaign</li>
+                <li class="flex gap-2.5"><i data-lucide="mail" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>Mailchimp to Brevo move, list clean-up, daily email and SMS</li>
+              </ul>
+              <div class="flex-1"></div>
+              <dl class="mt-6 grid grid-cols-3 gap-4 border-t border-slate-200 pt-5">
+                <div><dt class="sr-only">Stores</dt><dd class="text-2xl font-bold text-slate-900">76</dd><dd class="mt-1 text-sm text-slate-500 min-h-10">stores managed on Google</dd></div>
+                <div><dt class="sr-only">Subscribers</dt><dd class="text-2xl font-bold text-slate-900">200K</dd><dd class="mt-1 text-sm text-slate-500 min-h-10">email and SMS subscribers</dd></div>
+                <div><dt class="sr-only">Open rate</dt><dd class="text-2xl font-bold text-slate-900">40%</dd><dd class="mt-1 text-sm text-slate-500 min-h-10">average email open rate</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article id="project-ph" class="flex scroll-mt-24 flex-col overflow-hidden rounded-xl border border-slate-200 bg-white">
+            <img src="projects/ph-home.webp" alt="Peter Harris Clothes home page" width="1400" height="650" loading="lazy" class="block aspect-[16/7] w-full border-b border-slate-200 object-cover object-top">
+            <div class="flex flex-1 flex-col p-6 lg:p-8">
+              <div class="flex h-11 items-center"><img src="projects/logo-ph.png" alt="Peter Harris" width="600" height="156" class="h-10 w-auto" loading="lazy"></div>
+              <h3 class="mt-5 text-xl font-bold tracking-tight text-slate-900 lg:text-2xl">From WordPress to Shopify, then two new stores.</h3>
+              <ul class="mt-4 space-y-2.5 text-[15px] text-slate-600">
+                <li class="flex gap-2.5"><i data-lucide="arrow-right-left" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>Full WordPress to Shopify migration with every product listing</li>
+                <li class="flex gap-2.5"><i data-lucide="store" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>One store serving two brands, with its own domain, logo and title</li>
+                <li class="flex gap-2.5"><i data-lucide="truck" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>Order fulfillment workflow from checkout to shipping</li>
+                <li class="flex gap-2.5"><i data-lucide="megaphone" class="mt-0.5 h-4 w-4 shrink-0 text-brand"></i>Google listings and opening promotions for each new location</li>
+              </ul>
+              <div class="flex-1"></div>
+              <dl class="mt-6 grid grid-cols-3 gap-4 border-t border-slate-200 pt-5">
+                <div><dt class="sr-only">New stores</dt><dd class="text-2xl font-bold text-slate-900">2</dd><dd class="mt-1 text-sm text-slate-500 min-h-10">new stores launched with local marketing</dd></div>
+                <div><dt class="sr-only">Brands</dt><dd class="text-2xl font-bold text-slate-900">2 in 1</dd><dd class="mt-1 text-sm text-slate-500 min-h-10">brands on one Shopify store</dd></div>
+                <div><dt class="sr-only">Platform</dt><dd class="text-2xl font-bold text-slate-900">Shopify</dd><dd class="mt-1 text-sm text-slate-500 min-h-10">migrated from WordPress</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- built by us: mail order tool -->
+      <article id="project-tool" class="relative mt-6 scroll-mt-24 overflow-hidden rounded-2xl bg-hero text-white">
+        <div class="pointer-events-none absolute -left-24 -top-24 h-80 w-80 rounded-full bg-blue-600/25 blur-3xl"></div>
+        <div class="relative grid gap-8 p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] lg:gap-12 lg:p-10">
+          <div>
+            <p class="inline-flex items-center gap-2 rounded-full border border-white/15 px-3 py-1 text-xs font-medium text-sky-300"><i data-lucide="sparkles" class="h-3.5 w-3.5"></i>Built by us for Especially Yours</p>
+            <h3 class="mt-5 text-2xl font-bold tracking-tight lg:text-[28px] lg:leading-tight">AI that reads paper order forms.</h3>
+            <p class="mt-3 text-slate-300">Especially Yours still sells through printed catalogs, and orders arrive by post. Our tool reads each scanned form, a team member confirms the details, and every order moves through payment, support and refunds in one place.</p>
+            <ol class="mt-6 space-y-3 text-[15px] text-slate-200">
+              <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/10 text-xs font-semibold">1</span>AI extracts each order from the scanned form</li>
+              <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/10 text-xs font-semibold">2</span>A team member reviews and confirms the details</li>
+              <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/10 text-xs font-semibold">3</span>SKUs, quantities and totals are checked against live inventory</li>
+              <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/10 text-xs font-semibold">4</span>Card, cheque and money order payments are tracked to clearance</li>
+              <li class="flex gap-3"><span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-white/10 text-xs font-semibold">5</span>Problems go to a support queue, and refunds need approval</li>
+            </ol>
+            <div class="mt-7 grid grid-cols-2 gap-3">
+              <div class="rounded-xl border border-white/10 bg-white/5 p-4"><p class="text-sm text-slate-400">Before, per batch of 20–25</p><p class="mt-1 text-2xl font-bold">1 full day</p></div>
+              <div class="rounded-xl border border-sky-400/30 bg-sky-400/10 p-4"><p class="text-sm text-sky-200">Now</p><p class="mt-1 text-2xl font-bold text-white">4–5 hours</p></div>
+            </div>
+          </div>
+          <figure class="self-center overflow-hidden rounded-xl border border-white/10 bg-white shadow-2xl shadow-black/40">
+            <img src="projects/ey-tool.webp" alt="Mail order tool dashboard showing the order pipeline, with customer details blurred" width="1400" height="679" loading="lazy" class="block w-full">
+          </figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ Ways to work: stacked cards on scroll ============ -->
+  <section id="ways" class="py-12 lg:py-16">
+    <div class="mx-auto grid max-w-[1600px] gap-8 px-4 sm:px-6 lg:grid-cols-[340px_1fr] lg:gap-14 lg:px-10">
+      <div>
+        <div class="lg:sticky lg:top-24">
+          <h2 class="text-2xl font-bold tracking-tight text-slate-900 lg:text-3xl">Four ways to work with us.</h2>
+          <p class="mt-2 text-base text-slate-600">Start with one task or hand over a whole function. Scroll to compare, from the lightest commitment to the deepest partnership.</p>
+          <ol class="mt-6 hidden space-y-1 lg:block">{{STACK_STEPS}}
+          </ol>
+          <div class="mt-6 hidden h-1 overflow-hidden rounded-full bg-slate-200 lg:block"><div id="stackBar" class="h-full w-1/4 rounded-full bg-gradient-to-r from-sky-400 via-blue-600 to-hero transition-[width] duration-300"></div></div>
+        </div>
+      </div>
+      <div class="stack flex flex-col gap-6 pb-6" id="stack">{{STACK_CARDS}}
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Testimonials: carousel ============ -->
+  <section id="testimonials" class="border-t border-slate-200 bg-slate-50 py-12">
+    <div class="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+      <div class="flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h2 class="text-2xl font-bold tracking-tight text-slate-900 lg:text-3xl">What our global clients say.</h2>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-sm"><i data-lucide="star" class="h-4 w-4 fill-amber-400 text-amber-400"></i><b class="font-semibold">4.9</b><span class="text-slate-500">client rating</span></span>
+          <button id="prev" aria-label="Previous" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white hover:bg-slate-100"><i data-lucide="chevron-left" class="h-4 w-4"></i></button>
+          <button id="next" aria-label="Next" class="inline-flex h-10 w-10 items-center justify-center rounded-full border border-slate-200 bg-white hover:bg-slate-100"><i data-lucide="chevron-right" class="h-4 w-4"></i></button>
+        </div>
+      </div>
+      <div id="track" tabindex="0" role="region" aria-label="Client testimonials, scroll sideways for more" class="track -mx-4 mt-6 flex snap-x snap-mandatory scroll-px-4 gap-4 overflow-x-auto scroll-smooth px-4 pb-2 sm:mx-0 sm:scroll-px-0 sm:px-0">{{REVIEWS}}
+      </div>
+      <div class="mt-4 flex justify-center gap-2" id="dots"></div>
+    </div>
+  </section>
+
+  <!-- ============ Contact: Google Form, styled, two steps ============ -->
+  <section id="contact" class="scroll-mt-16 py-12 lg:py-16">
+    <div class="mx-auto max-w-[1600px] px-4 sm:px-6 lg:px-10">
+      <div class="relative overflow-hidden rounded-2xl bg-hero px-6 py-10 text-white lg:px-14 lg:py-14">
+        <div class="pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full bg-blue-600/30 blur-3xl"></div>
+        <div class="relative grid gap-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,600px)] lg:gap-16">
+          <div class="flex flex-col">
+            <h2 class="text-3xl font-bold tracking-tight lg:text-4xl">Ready to hand over the work?</h2>
+            <p class="mt-3 max-w-xl text-base text-slate-400 lg:text-lg">Tell us what you need, and we'll come back with a team, a plan and a timeline. Prefer to talk first? Book a free 15-minute call.</p>
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-start xl:flex-row">
+              <a {{BOOK}} class="inline-flex h-12 items-center justify-center gap-2 rounded-md bg-white px-6 text-sm font-medium text-slate-900 hover:bg-slate-100 sm:h-11"><i data-lucide="calendar-clock" class="h-4 w-4"></i>Book a free 15-minute call</a>
+            </div>
+            <ul class="mt-10 space-y-4 text-sm text-slate-300">
+              <li><a href="mailto:info@icpsolutions.in" class="inline-flex items-center gap-3 hover:text-white"><span class="flex h-9 w-9 items-center justify-center rounded-md border border-white/10 bg-white/5"><i data-lucide="mail" class="h-4 w-4 text-sky-300"></i></span>info@icpsolutions.in</a></li>
+              <li><a href="tel:+914029329474" class="inline-flex items-center gap-3 hover:text-white"><span class="flex h-9 w-9 items-center justify-center rounded-md border border-white/10 bg-white/5"><i data-lucide="phone" class="h-4 w-4 text-sky-300"></i></span>+91 40 2932 9474</a></li>
+            </ul>
+          </div>
+
+          <div class="rounded-xl bg-white p-6 text-slate-900 shadow-2xl shadow-black/30 lg:p-8">
+            <form id="lead" novalidate>
+              <div class="flex items-center justify-between gap-4">
+                <p class="text-lg font-semibold" id="leadHead">About you</p>
+                <p class="text-sm text-slate-500" id="leadStep">Step 1 of 2</p>
+              </div>
+              <div class="mt-3 h-1 overflow-hidden rounded-full bg-slate-100"><div id="leadBar" class="h-full w-1/2 rounded-full bg-brand transition-[width] duration-300"></div></div>
+
+              <!-- honeypot: real people never see or fill this -->
+              <div class="absolute -left-[9999px]" aria-hidden="true"><label>Leave empty<input type="text" name="hp" tabindex="-1" autocomplete="off"></label></div>
+
+              <fieldset class="lead-step mt-6 grid gap-4 sm:grid-cols-2" data-step="1">
+                <legend class="sr-only">About you</legend>
+                <label class="fld"><span>Full name <b>*</b></span><input name="name" required autocomplete="name"></label>
+                <label class="fld"><span>Email <b>*</b></span><input name="email" type="email" required autocomplete="email"></label>
+                <label class="fld"><span>Company or store name <b>*</b></span><input name="company" required autocomplete="organization"></label>
+                <label class="fld"><span>Website or store URL</span><input name="url" type="text" inputmode="url" placeholder="yourstore.com" autocomplete="url"></label>
+                <label class="fld"><span>Phone or WhatsApp</span><input name="phone" type="tel" placeholder="+1 555 010 0000" autocomplete="tel"></label>
+                <label class="fld"><span>Country <b>*</b></span><select name="country" required><option value="">Select</option><option>United States</option><option>United Kingdom</option><option>Australia</option><option>Other</option></select></label>
+              </fieldset>
+
+              <fieldset class="lead-step mt-6" data-step="2" hidden>
+                <legend class="sr-only">Your project</legend>
+                <p class="text-sm font-medium">Services you're interested in <b class="text-rose-600">*</b></p>
+                <div class="mt-2 grid gap-2 sm:grid-cols-2" id="leadSvc">{{FORM_SERVICES}}</div>
+                <p class="mt-1.5 hidden text-sm text-rose-600" id="svcErr">Pick at least one, or "Not sure yet".</p>
+                <p class="mt-5 text-sm font-medium">Your platform</p>
+                <div class="mt-2 flex flex-wrap gap-2" id="leadPlat">{{FORM_PLATFORMS}}</div>
+                <label class="fld mt-2 hidden" id="platOtherWrap"><span class="sr-only">Other platform</span><input name="platform_other" placeholder="Which platform?"></label>
+                <label class="fld mt-5"><span>Tell us about your project <b>*</b></span><textarea name="message" rows="4" required placeholder="What do you sell, what do you need help with, and by when?"></textarea></label>
+              </fieldset>
+
+              <div class="mt-6 flex items-center justify-between gap-3" id="leadNav">
+                <button type="button" id="leadBack" class="inline-flex h-11 items-center gap-1.5 rounded-md px-3 text-sm font-medium text-slate-600 hover:bg-slate-100" hidden><i data-lucide="arrow-left" class="h-4 w-4"></i>Back</button>
+                <span class="text-xs text-slate-500" id="leadNote">* Required</span>
+                <button type="submit" id="leadNext" class="ml-auto inline-flex h-11 items-center gap-2 rounded-md bg-brand px-5 text-sm font-medium text-white hover:bg-blue-700 disabled:opacity-60"><span id="leadNextTxt">Next</span><i data-lucide="arrow-right" class="h-4 w-4"></i></button>
+              </div>
+            </form>
+
+            <div id="leadDone" class="flex flex-col items-start py-6" hidden tabindex="-1">
+              <span class="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-50 text-emerald-600"><i data-lucide="check" class="h-6 w-6"></i></span>
+              <p class="mt-5 text-2xl font-bold tracking-tight" id="leadThanks">Thanks, your request is in.</p>
+              <p class="mt-2 text-slate-600">We'll read it and reply by email with a few questions and a suggested plan. Want to talk sooner?</p>
+              <a {{BOOK}} class="mt-6 inline-flex h-11 items-center gap-2 rounded-md bg-brand px-5 text-sm font-medium text-white hover:bg-blue-700"><i data-lucide="calendar-clock" class="h-4 w-4"></i>Book a free 15-minute call</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ============ Footer ============ -->
+<footer id="site-footer" class="border-t border-slate-200 bg-white">
+  <div class="mx-auto grid max-w-[1600px] grid-cols-2 gap-8 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-10 lg:py-14">
+    <div class="col-span-2 lg:col-span-4">
+      <div class="flex items-center gap-2.5">{{LOGO}}<span class="text-[17px] font-semibold">ICP Business</span></div>
+      <p class="mt-4 max-w-sm text-sm leading-relaxed text-slate-500">Intelligent technology, specialized teams and dependable global delivery, helping businesses simplify operations and grow.</p>
+    </div>
+    <div class="col-span-1 lg:col-span-2"><p class="text-sm font-semibold">On this page</p><ul class="mt-4 space-y-2.5 text-sm text-slate-500"><li><a class="hover:text-slate-900" href="#services">Services</a></li><li><a class="hover:text-slate-900" href="#projects">Ways to work</a></li><li><a class="hover:text-slate-900" href="#testimonials">Testimonials</a></li></ul></div>
+    <div class="col-span-1 lg:col-span-2" id="about"><p class="text-sm font-semibold">Company</p><ul class="mt-4 space-y-2.5 text-sm text-slate-500"><li><a class="hover:text-slate-900" href="https://icpsolutions.in/about-us/">About us</a></li><li><a class="hover:text-slate-900" href="https://icpsolutions.in/capabilities/">Capabilities</a></li><li><a class="hover:text-slate-900" href="https://icpsolutions.in/careers/">Careers</a></li></ul></div>
+    <div class="col-span-2 lg:col-span-4"><p class="text-sm font-semibold">Get in touch</p>
+      <ul class="mt-4 space-y-3 text-sm text-slate-500">
+        <li class="flex gap-3"><i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0 text-slate-400"></i>Module-A2, Quadrant-2, Fifth Floor, Cyber Towers, Hitec City, Hyderabad 500081, India</li>
+        <li class="flex gap-3"><i data-lucide="mail" class="h-4 w-4 shrink-0 text-slate-400"></i><a class="hover:text-slate-900" href="mailto:info@icpsolutions.in">info@icpsolutions.in</a></li>
+        <li class="flex gap-3"><i data-lucide="phone" class="h-4 w-4 shrink-0 text-slate-400"></i><a class="hover:text-slate-900" href="tel:+914029329474">+91 40 2932 9474</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t border-slate-200"><div class="mx-auto flex max-w-[1600px] flex-col gap-3 px-4 py-5 text-sm text-slate-500 sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-10"><p>© <span id="yr">2026</span> ICP Business. All rights reserved.</p><p class="flex gap-6"><a class="hover:text-slate-900" href="https://icpsolutions.in/privacy-policy/">Privacy policy</a><a class="hover:text-slate-900" href="https://icpsolutions.in/terms-conditions/">Terms &amp; conditions</a></p></div></div>
+</footer>
+
+<!-- ============ Sheet (service details) ============ -->
+<div id="sheetBg" class="sheet-bg fixed inset-0 z-50 bg-slate-950/60 backdrop-blur-[2px]"></div>
+<div id="sheet" class="sheet fixed inset-x-0 bottom-0 z-50 flex h-[88dvh] flex-col rounded-t-2xl bg-white shadow-2xl lg:inset-x-auto lg:inset-y-0 lg:right-0 lg:h-auto lg:w-[560px] lg:rounded-none lg:border-l lg:border-slate-200" role="dialog" aria-modal="true" aria-labelledby="shTitle">
+  <div class="flex items-start gap-4 border-b border-slate-200 p-6">
+    <span class="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-brand text-white" id="shIcon"></span>
+    <div class="min-w-0 flex-1"><p class="text-sm font-medium text-brand" id="shCat"></p><h2 class="mt-0.5 text-xl font-semibold tracking-tight" id="shTitle"></h2><p class="mt-1 text-sm text-slate-500" id="shSum"></p></div>
+    <button id="shClose" aria-label="Close" class="inline-flex h-9 w-9 items-center justify-center rounded-md hover:bg-slate-100"><i data-lucide="x" class="h-4 w-4"></i></button>
+  </div>
+  <div class="flex-1 overflow-y-auto p-6" tabindex="0">
+    <p class="text-sm font-semibold">What's included</p>
+    <ul class="mt-3 divide-y divide-slate-100 rounded-lg border border-slate-200" id="shScope"></ul>
+    <div class="mt-6 grid gap-3 sm:grid-cols-2">
+      <div class="rounded-lg border border-slate-200 p-4"><p class="flex items-center gap-2 text-sm font-semibold"><i data-lucide="wrench" class="h-4 w-4 text-slate-400"></i>Platforms and tools</p><p class="mt-1.5 text-sm text-slate-600" id="shPlat"></p></div>
+      <div class="rounded-lg border border-slate-200 p-4"><p class="flex items-center gap-2 text-sm font-semibold"><i data-lucide="package-check" class="h-4 w-4 text-slate-400"></i>What you receive</p><p class="mt-1.5 text-sm text-slate-600" id="shDel"></p></div>
+    </div>
+  </div>
+  <div class="flex flex-col-reverse gap-2 border-t border-slate-200 p-4 sm:flex-row sm:justify-end">
+    <button id="shClose2" class="inline-flex h-11 justify-center sm:h-10 items-center rounded-md border border-slate-200 px-4 text-sm font-medium hover:bg-slate-100">Close</button>
+    <a id="shCta" href="#contact" class="inline-flex h-11 items-center justify-center gap-2 sm:h-10 rounded-md bg-brand px-4 text-sm font-medium text-white hover:bg-blue-700"><i data-lucide="mail" class="h-4 w-4"></i>Ask about this service</a>
+  </div>
+</div>
+
+<script src="hero.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>

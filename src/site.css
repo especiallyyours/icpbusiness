@@ -1,0 +1,88 @@
+/* shadcn-style tokens mapped to the ICP brand: background white/slate-50, foreground slate-900,
+   primary #2563eb, dark surfaces #0b1120, accent sky/cyan. Lucide icons throughout. */
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+:focus-visible{outline:2px solid #2563eb;outline-offset:2px;border-radius:6px}
+
+/* nav underline */
+.navlink{position:relative;display:inline-flex;align-items:center;gap:4px;height:100%;font-size:14px;font-weight:500;color:#cbd5e1;transition:color .2s}
+.navlink:hover,.navlink.on,.navlink[aria-expanded="true"]{color:#fff}
+.ubar{position:absolute;bottom:0;height:2px;border-radius:2px;background:#3FD0F0;opacity:0;transition:left .35s cubic-bezier(.2,0,0,1),width .35s cubic-bezier(.2,0,0,1),opacity .2s}
+.mega{opacity:0;transform:translateY(-6px) scale(.99);pointer-events:none;transition:opacity .18s,transform .18s}
+.mega.open{opacity:1;transform:none}
+.mega.open .mega-card{pointer-events:auto}
+
+/* bento tiles: light by default, one dark "active" tile follows the pointer */
+.tile{background:#fff;border-color:#e2e8f0;transition:background-color .45s cubic-bezier(.2,0,0,1),border-color .45s,box-shadow .45s,opacity .3s,transform .3s}
+.tile .t-icon{background:#f8fafc;border-color:#e2e8f0;color:#2563eb;transition:all .45s}
+.tile .t-badge{background:#f1f5f9;border-color:transparent;color:#334155;transition:all .45s}
+.tile .t-title{color:#0f172a;transition:color .45s}
+.tile .t-desc,.tile .t-count{color:#64748b;transition:color .45s}
+.tile .t-pill{background:#fff;border-color:#e2e8f0;color:#334155;transition:all .45s}
+.tile .t-btn{color:#0f172a;border:1px solid #e2e8f0;transition:all .45s}
+.tile .t-btn:hover{background:#f1f5f9}
+.tile.on{background:#0b1120;border-color:#1e293b;box-shadow:0 24px 48px -28px rgba(11,17,32,.7)}
+.tile.on .t-icon{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.12);color:#7dd3fc}
+.tile.on .t-badge{background:rgba(56,189,248,.12);color:#7dd3fc}
+.tile.on .t-title{color:#fff}
+.tile.on .t-desc,.tile.on .t-count{color:#94a3b8}
+.tile.on .t-pill{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.12);color:#cbd5e1}
+.tile.on .t-btn{color:#fff;border-color:rgba(255,255,255,.15)}
+.tile.on .t-btn:hover{background:rgba(255,255,255,.08)}
+.mmenu:not([hidden]){animation:fade .25s cubic-bezier(.2,0,0,1)}
+body.lock{overflow:hidden}
+[hidden]{display:none!important}
+.tabtrig{height:32px;padding:0 12px;border-radius:6px;font-size:14px;font-weight:500;color:#64748b;transition:all .2s;white-space:nowrap}
+.tabtrig:hover{color:#0f172a}
+.tabtrig[aria-selected="true"]{background:#fff;color:#0f172a;box-shadow:0 1px 3px rgba(15,23,42,.12)}
+
+/* ways tabs */
+.way-tab{background:transparent;border-color:transparent;transition:all .2s}
+.way-tab:hover{background:#fff;border-color:#e2e8f0}
+.way-tab .w-icon{background:#fff;border-color:#e2e8f0;color:#64748b;transition:all .2s}
+.way-tab .w-chev{color:transparent;transition:color .2s}
+.way-tab[aria-selected="true"]{background:#fff;border-color:#e2e8f0;box-shadow:0 1px 3px rgba(15,23,42,.08)}
+.way-tab[aria-selected="true"] .w-icon{background:#2563eb;border-color:#2563eb;color:#fff}
+.way-tab[aria-selected="true"] .w-chev{color:#2563eb}
+.way-panel{animation:fade .35s cubic-bezier(.2,0,0,1)}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}}
+
+/* stacked cards */
+.stack-card{transform-origin:50% 0;will-change:transform;transition:filter .2s}
+.stack-step{color:#64748b;transition:background-color .2s,color .2s}
+.stack-step .s-dot{border-color:#e2e8f0;background:#fff;color:#94a3b8;transition:all .2s}
+.stack-step:hover{color:#0f172a}
+.stack-step.on{background:#fff;color:#0f172a;box-shadow:0 1px 3px rgba(15,23,42,.08)}
+.stack-step.on .s-dot{background:#2563eb;border-color:#2563eb;color:#fff}
+
+/* sheet */
+.sheet-bg{opacity:0;pointer-events:none;transition:opacity .25s}
+.sheet-bg.open{opacity:1;pointer-events:auto}
+.sheet{transform:translateY(100%);visibility:hidden;transition:transform .35s cubic-bezier(.2,0,0,1),visibility 0s .35s}
+@media(min-width:1024px){.sheet{transform:translateX(100%)}}
+.sheet.open{transform:none;visibility:visible;transition:transform .35s cubic-bezier(.2,0,0,1),visibility 0s}
+.track{scrollbar-width:none}.track::-webkit-scrollbar{display:none}
+/* hero visual from the live page, sized for this layout */
+.ecom-hero-visual{max-width:600px}
+
+
+/* contact form */
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500;color:#0f172a}
+.fld b,.fld span b{color:#e11d48;font-weight:500}
+.fld input,.fld select,.fld textarea{width:100%;border:1px solid #cbd5e1;border-radius:8px;background:#fff;padding:10px 12px;font-size:15px;font-weight:400;color:#0f172a;transition:border-color .15s,box-shadow .15s}
+.fld input,.fld select{height:44px}
+.fld textarea{resize:vertical;min-height:110px}
+.fld input::placeholder,.fld textarea::placeholder{color:#94a3b8}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:none;border-color:#2563eb;box-shadow:0 0 0 3px rgba(37,99,235,.18)}
+.fld.bad input,.fld.bad select,.fld.bad textarea{border-color:#e11d48;box-shadow:0 0 0 3px rgba(225,29,72,.12)}
+.opt{position:relative;display:flex;cursor:pointer}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt span{display:flex;align-items:center;width:100%;min-height:40px;border:1px solid #e2e8f0;border-radius:8px;padding:8px 12px 8px 36px;font-size:14px;color:#334155;position:relative;transition:all .15s}
+.opt span::before{content:"";position:absolute;left:12px;top:50%;width:16px;height:16px;margin-top:-8px;border:1px solid #94a3b8;border-radius:4px;background:#fff}
+.opt:hover span{border-color:#cbd5e1;background:#f8fafc}
+.opt input:checked+span{border-color:#2563eb;background:#eff6ff;color:#0f172a}
+.opt input:checked+span::before{border-color:#2563eb;background:#2563eb url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/12px no-repeat}
+.opt input:focus-visible+span{outline:2px solid #2563eb;outline-offset:2px}
+.opt-pill span{width:auto;border-radius:999px;padding:6px 14px;min-height:36px}
+.opt-pill span::before{display:none}

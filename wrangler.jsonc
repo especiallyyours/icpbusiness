@@ -1,0 +1,10 @@
+{
+  // Cloudflare Workers static site: serves everything in ./dist, with dist/404.html for unknown paths.
+  "name": "icp-business",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
